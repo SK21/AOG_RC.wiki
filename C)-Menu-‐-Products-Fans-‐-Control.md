@@ -9,5 +9,9 @@
     * the maximum power sent to the valve/motor when rate error is large. When the error gets less than 20% the rate of adjustment is decreased to 75% of normal. When the error gets below 4% no further rate adjustment is made.
 5.	PWM Minimum
     * the minimum power sent to the valve/motor to begin adjustment
-6.	Pressing on the button with the arrow and hard drive enters the default values for these settings.
-7.	Pressing on the graph button shows a tuning graph to help with adjusting the settings.
+6.	PID Scaling
+    * Divisor sets the resulting value size
+    * P example shows the effect of the scaling
+7.	Pressing on the button with the arrow and hard drive enters the default values for these settings.
+8.	Pressing on the graph button shows a tuning graph to help with adjusting the settings.
+
