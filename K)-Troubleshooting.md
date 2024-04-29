@@ -16,10 +16,11 @@ No UPM:
 4. aog connected
 5. module connected
 6. sensor counts/unit
+7. base rate
+8. pid values sent to the module?
+9. control type, is it a valve or motor?
 
 No Rate Adjust:
 1. in manual mode the master switch must be on
 2. minimum pwm too low
-7. base rate
-8. pid values sent to the module?
-9. control type, is it a valve or motor?
+
