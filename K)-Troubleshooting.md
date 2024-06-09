@@ -24,3 +24,6 @@ No Rate Adjust:
 1. in manual mode the master switch must be on
 2. minimum pwm too low
 
+Motor won't turn off:
+1. minimum pwm should be 0
+
