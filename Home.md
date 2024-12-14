@@ -10,7 +10,7 @@ RateController (RC) is an add-on app that works with AgOpenGPS (https://github.c
 
 **Module Installation**
 
-There are various pcbs for the Nano, Teensy, ESP8266 and ESP32. They can be installed with the arduino IDE or PCBsetup. https://github.com/SK21/PCBsetup . The Nano and Teensy need a serial connection. ESP8266 can use serial or OTA wifi. The ESP32 can update from its hotspot web page.
+There are various pcbs for the Nano, Teensy, ESP8266 and ESP32. They can be installed with the arduino IDE or PCBsetup. https://github.com/SK21/PCBsetup . The Nano and Teensy need a serial connection. ESP8266 can use serial or OTA wifi. The ESP32 can update from its hotspot web page. Boards can be found at https://github.com/AgHardware/Rate_Control
 
 
 **Connecting to a module**
