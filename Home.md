@@ -16,15 +16,15 @@ There are various pcbs for the Nano, Teensy, ESP8266 and ESP32. They can be inst
 **Connecting to a module**
 1.	Upload the firmware.
 2.	Connect an Ethernet cable between the module and the tablet/router/network switch.
-3.	In the rate app go to Menu – Module Config – Network.
+3.	In the rate app go to Menu – Modules – Network.
 4.	Select the Local IP.
 5.	Save the changes with the down arrow in the lower right of the dialog.
 6.	Press the up arrow in the centre of the dialog to send the subnet setting to the module.
-7.	Go to Menu – Products – Product 1.
-8.	Select the Options tab and check that the Module ID is 0.
+7.	Go to Menu – Products – Product A.
+8.	Select Settings and check that the Module ID is 0.
 9.	The Mod icon should turn green when connected.
-10. Check connection on the Comm Diagnostics page. The Subnet Address should be
-the one selected in step 4. The Ethernet tab should show information being sent        and received.
+10. Check connection on the Help page. The Subnet Address should be
+the one selected in step 4. The Ethernet window should show information being sent        and received.
 
 
 
